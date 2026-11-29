@@ -173,7 +173,9 @@
     "skinName": "浪漫满厢",
     "skinIndex": 1,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_濯尘芙蓉_skin1.png"
   },
   "char_1026_gvial2": {
     "skinId": "char_1026_gvial2@summer#12",
@@ -267,7 +269,9 @@
     "skinName": "《上任达维镇》",
     "skinIndex": 1,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_涤火杰西卡_skin1.png"
   },
   "char_1035_wisdel": {
     "skinId": "char_1035_wisdel@game#9",
@@ -313,7 +317,9 @@
     "skinName": "无际之帆",
     "skinIndex": 1,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_引星棘刺_skin1.png"
   },
   "char_103_angel": {
     "skinId": "char_103_angel@sale#8",
@@ -383,7 +389,9 @@
     "skinName": "一闪极意",
     "skinIndex": 1,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_斩业星熊_skin1.png"
   },
   "char_1045_svash2": {
     "skinId": "char_1045_svash2@sale#20",
@@ -465,7 +473,9 @@
     "skinName": "未知的旅行",
     "skinIndex": 1,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_远山_skin1.png"
   },
   "char_110_deepcl": {
     "skinId": "char_110_deepcl@winter#3",
@@ -595,7 +605,9 @@
     "skinName": "星月漂流记",
     "skinIndex": 2,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_克洛丝_skin2.png"
   },
   "char_126_shotst": {
     "skinId": "char_126_shotst@epoque#28",
@@ -737,7 +749,9 @@
     "skinName": "典雅噩兆",
     "skinIndex": 1,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_拉普兰德_skin1.png"
   },
   "char_141_nights": {
     "skinId": "char_141_nights@breaker#1",
@@ -1095,7 +1109,9 @@
     "skinName": "从容时刻",
     "skinIndex": 1,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_翎羽_skin1.png"
   },
   "char_193_frostl": {
     "skinId": "char_193_frostl@boc#4",
@@ -1165,7 +1181,9 @@
     "skinName": "无言狂响",
     "skinIndex": 2,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_讯使_skin2.png"
   },
   "char_199_yak": {
     "skinId": "char_199_yak@summer#1",
@@ -1175,7 +1193,9 @@
     "skinName": "沙滩护卫 GT.001",
     "skinIndex": 1,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_角峰_skin1.png"
   },
   "char_2012_typhon": {
     "skinId": "char_2012_typhon@summer#17",
@@ -1257,7 +1277,9 @@
     "skinName": "全能演员",
     "skinIndex": 2,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_重岳_skin2.png"
   },
   "char_2025_shu": {
     "skinId": "char_2025_shu@nlc#1",
@@ -1507,7 +1529,9 @@
     "skinName": "君子兰",
     "skinIndex": 3,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_杰西卡_skin3.png"
   },
   "char_236_rope": {
     "skinId": "char_236_rope@summer#2",
@@ -1649,7 +1673,9 @@
     "skinName": "都会送报员",
     "skinIndex": 2,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_格雷伊_skin2.png"
   },
   "char_254_vodfox": {
     "skinId": "char_254_vodfox@yun#8",
@@ -1659,7 +1685,9 @@
     "skinName": "绣云鹤",
     "skinIndex": 2,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_巫恋_skin2.png"
   },
   "char_258_podego": {
     "skinId": "char_258_podego@epoque#9",
@@ -1765,7 +1793,9 @@
     "skinName": "奇工妙想",
     "skinIndex": 3,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_星极_skin3.png"
   },
   "char_275_breeze": {
     "skinId": "char_275_breeze@unveiling#4",
@@ -1919,7 +1949,9 @@
     "skinName": "夏卉 FA017",
     "skinIndex": 2,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_安洁莉娜_skin2.png"
   },
   "char_293_thorns": {
     "skinId": "char_293_thorns@boc#8",
@@ -2133,7 +2165,9 @@
     "skinName": "新地形",
     "skinIndex": 2,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_稀音_skin2.png"
   },
   "char_337_utage": {
     "skinId": "char_337_utage@epoque#15",
@@ -2179,7 +2213,9 @@
     "skinName": "悠然假日 HD71",
     "skinIndex": 1,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_寒檀_skin1.png"
   },
   "char_343_tknogi": {
     "skinId": "char_343_tknogi@snow#6",
@@ -2261,7 +2297,9 @@
     "skinName": "一人车队",
     "skinIndex": 1,
     "avatar": true,
-    "portrait": false
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_贾维_skin1.png"
   },
   "char_350_surtr": {
     "skinId": "char_350_surtr@ambienceSynesthesia#6",
