@@ -1618,16 +1618,16 @@
     "portraitFile": "半身像_塑心_skin1.png"
   },
   "char_248_mgllan": {
-    "skinId": "char_248_mgllan@kitchen#1",
-    "assetId": "char_248_mgllan_kitchen#1",
-    "getTime": 1592467200,
-    "sortId": 383,
-    "skinName": "回味冰霜雪",
-    "skinIndex": 1,
+    "skinId": "char_248_mgllan@epoque#60",
+    "assetId": "char_248_mgllan_epoque#60",
+    "getTime": 1796068800,
+    "sortId": 141,
+    "skinName": "绿影之下",
+    "skinIndex": 2,
     "avatar": true,
     "portrait": true,
     "portraitSource": "prts-halfbody",
-    "portraitFile": "半身像_麦哲伦_skin1.png"
+    "portraitFile": "半身像_麦哲伦_skin2.png"
   },
   "char_249_mlyss": {
     "skinId": "char_249_mlyss@ambienceSynesthesia#6",
