@@ -848,6 +848,12 @@
   "char_4237_jcinta": {
     "gender": "unknown"
   },
+  "char_4240_roland": {
+    "gender": "unknown"
+  },
+  "char_4241_renatu": {
+    "gender": "unknown"
+  },
   "char_4245_alga": {
     "gender": "unknown"
   },
@@ -1279,6 +1285,9 @@
   },
   "char_4146_nymph": {
     "gender": "female"
+  },
+  "char_4152_morphs": {
+    "gender": "unknown"
   },
   "char_416_zumama": {
     "gender": "female"

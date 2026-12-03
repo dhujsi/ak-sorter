@@ -2264,6 +2264,22 @@
     "subProfession": "bearer"
   },
   {
+    "id": "char_4240_roland",
+    "name": "罗兰",
+    "appellation": "Roland",
+    "star": 5,
+    "profession": "SNIPER",
+    "subProfession": "mechanizedrifleman"
+  },
+  {
+    "id": "char_4241_renatu",
+    "name": "初旬",
+    "appellation": "Renature",
+    "star": 5,
+    "profession": "MEDIC",
+    "subProfession": "incantationmedic"
+  },
+  {
     "id": "char_4245_alga",
     "name": "奥尔佳",
     "appellation": "Ольга",
@@ -3414,6 +3430,14 @@
     "star": 6,
     "profession": "CASTER",
     "subProfession": "primcaster"
+  },
+  {
+    "id": "char_4152_morphs",
+    "name": "莫菲丝",
+    "appellation": "Morpheus",
+    "star": 6,
+    "profession": "CASTER",
+    "subProfession": "soulcaster"
   },
   {
     "id": "char_416_zumama",
