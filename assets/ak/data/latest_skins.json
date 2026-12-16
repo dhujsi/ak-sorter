@@ -3933,6 +3933,18 @@
     "portraitSource": "prts-halfbody",
     "portraitFile": "半身像_焰尾_skin1.png"
   },
+  "char_4213_skybx": {
+    "skinId": "char_4213_skybx@epoque#62",
+    "assetId": "char_4213_skybx_epoque#62",
+    "getTime": 1797364800,
+    "sortId": 146,
+    "skinName": "探天",
+    "skinIndex": 1,
+    "avatar": true,
+    "portrait": true,
+    "portraitSource": "prts-halfbody",
+    "portraitFile": "半身像_天空盒_skin1.png"
+  },
   "char_4215_buddy": {
     "skinId": "char_4215_buddy@mh#2",
     "assetId": "char_4215_buddy_mh#2",
