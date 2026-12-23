@@ -1,11 +1,11 @@
 {
   "char_002_amiya": {
-    "skinId": "char_1001_amiya2@sale#16",
-    "assetId": "char_1001_amiya2_sale#16",
-    "getTime": 1766493000,
-    "sortId": 24,
-    "skinName": "于万千宇宙之中",
-    "skinIndex": 6,
+    "skinId": "char_002_amiya@sale#21",
+    "assetId": "char_002_amiya_sale#21",
+    "getTime": 1798029000,
+    "sortId": 31,
+    "skinName": "溶溶月",
+    "skinIndex": 7,
     "avatar": true,
     "portrait": false
   },
@@ -3406,28 +3406,28 @@
     "portraitFile": "半身像_奥达_skin1.png"
   },
   "char_4132_ascln": {
-    "skinId": "char_4132_ascln@iteration#4",
-    "assetId": "char_4132_ascln_iteration#4",
-    "getTime": 1749096000,
-    "sortId": 496,
-    "skinName": "趋光之暗",
-    "skinIndex": 1,
+    "skinId": "char_4132_ascln@sale#21",
+    "assetId": "char_4132_ascln_sale#21",
+    "getTime": 1798029000,
+    "sortId": 33,
+    "skinName": "驻玉台",
+    "skinIndex": 2,
     "avatar": true,
     "portrait": true,
     "portraitSource": "prts-halfbody",
-    "portraitFile": "半身像_阿斯卡纶_skin1.png"
+    "portraitFile": "半身像_阿斯卡纶_skin2.png"
   },
   "char_4133_logos": {
-    "skinId": "char_4133_logos@ambienceSynesthesia#6",
-    "assetId": "char_4133_logos_ambienceSynesthesia#6",
-    "getTime": 1745481600,
-    "sortId": 430,
-    "skinName": "辉煌的静谧",
-    "skinIndex": 1,
+    "skinId": "char_4133_logos@sale#21",
+    "assetId": "char_4133_logos_sale#21",
+    "getTime": 1798029000,
+    "sortId": 32,
+    "skinName": "栖玄羽",
+    "skinIndex": 2,
     "avatar": true,
     "portrait": true,
     "portraitSource": "prts-halfbody",
-    "portraitFile": "半身像_逻各斯_skin1.png"
+    "portraitFile": "半身像_逻各斯_skin2.png"
   },
   "char_4134_cetsyr": {
     "skinId": "char_4134_cetsyr@epoque#50",
